@@ -29,6 +29,5 @@
 - [Infrastructure](Infrastructure)
 - [Deployment](Deployment)
 - [API](API)
-- [Git & GitHub](Git-&-GitHub)
 - [Meeting Notes](Meeting-Notes)
 - [Troubleshooting](Troubleshooting)
