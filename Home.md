@@ -25,7 +25,7 @@
 
 - [Project Overview](Project-Overview)
 - [Architecture](Architecture)
-- [Development](Development)
+- [Development](https://github.com/Team-likelion-2nd-Project/likelion-devops-7th-team04/blob/develop/docs/develop_convention.md)
 - [Infrastructure](Infrastructure)
 - [Deployment](Deployment)
 - [API](API)
