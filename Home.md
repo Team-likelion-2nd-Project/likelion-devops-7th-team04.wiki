@@ -10,8 +10,7 @@
 
 | Category | Description |
 |---|---|
-| Project Overview | 프로젝트 개요 및 목표 |
-| Requirements | 요구사항 및 기능 정의 |
+| Project | 프로젝트 개요 및 목표 |
 | Architecture | 시스템 구조 및 기술 스택 |
 | Development | 개발 환경 및 개발 규칙 |
 | Infrastructure | AWS 및 인프라 구성 |
@@ -21,13 +20,3 @@
 | Meeting Notes | 주요 회의 내용 및 의사결정 |
 | Troubleshooting | 개발 중 발생한 문제와 해결 방법 |
 
-## Quick Links
-
-- [Project Overview](Project-Overview)
-- [Architecture](Architecture)
-- [Development](https://github.com/Team-likelion-2nd-Project/likelion-devops-7th-team04/blob/develop/docs/develop_convention.md)
-- [Infrastructure](Infrastructure)
-- [Deployment](Deployment)
-- [API](API)
-- [Meeting Notes](Meeting-Notes)
-- [Troubleshooting](Troubleshooting)
