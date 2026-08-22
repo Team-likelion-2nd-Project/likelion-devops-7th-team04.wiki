@@ -59,9 +59,9 @@
 </details>
 
 <details>
-<summary>🔌 API</summary>
+<summary>🔌 CI/CD</summary>
 
-- [API Specification](API)
+- [CI/CD](CI/CD)
 
 </details>
 
