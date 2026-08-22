@@ -15,9 +15,9 @@
 <summary>🏗️ Architecture</summary>
 
 <details>
-<summary>Frontend</summary>
+<summary>Frontend Screen Spec</summary>
 
-- [Frontend Screen Spec](Frontend-Screen-Spec)
+- [Frontend Screen Spec v0.1](Frontend-Screen-Spec-v0.1)
 
 </details>
 
