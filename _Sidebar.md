@@ -15,28 +15,28 @@
 <summary>🏗️ Architecture</summary>
 
 <details>
-<summary>Frontend Screen Spec</summary>
+<summary>&nbsp;&nbsp;└─ Frontend Screen Spec</summary>
 
 - [Frontend Screen Spec ver1](Frontend-Screen-Spec-ver1)
 
 </details>
 
 <details>
-<summary>Backend</summary>
+<summary>&nbsp;&nbsp;└─ Backend</summary>
 
 - [Backend API Spec](Backend-API-Spec)
 
 </details>
 
 <details>
-<summary>Database</summary>
+<summary>&nbsp;&nbsp;└─ Database</summary>
 
 - [DB](DB)
 
 </details>
 
 <details>
-<summary>MSA gRPC</summary>
+<summary>&nbsp;&nbsp;└─ MSA gRPC</summary>
 
 - [MSA gRPC Spec](MSA-gRPC-Spec)
 
