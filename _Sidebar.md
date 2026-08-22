@@ -17,7 +17,7 @@
 <details>
 <summary>Frontend Screen Spec</summary>
 
-- [Frontend Screen Spec v0.1](Frontend-Screen-Spec-v0.1)
+- [Frontend Screen Spec ver1](Frontend-Screen-Spec-ver1)
 
 </details>
 
