@@ -61,7 +61,7 @@
 <details>
 <summary>🔌 CI/CD</summary>
 
-- [CI/CD](CI/CD)
+- [CI/CD](CI-CD)
 
 </details>
 
