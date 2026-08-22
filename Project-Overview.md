@@ -1,6 +1,6 @@
 # Project Overview
 
-## 1. Project Introduction
+## Project Introduction
 
 ### Project Name
 
@@ -16,7 +16,7 @@ RAG 기반 챗봇을 활용해 개발된 서비스의 범위를 벗어나지 않
 
 ---
 
-## 2. Service
+## Service
 
 ### 기능 요구사항
 
