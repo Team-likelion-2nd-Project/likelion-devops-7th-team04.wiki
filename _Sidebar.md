@@ -12,15 +12,37 @@
 </details>
 
 <details>
-<summary>🎲 Architecture</summary>
+<summary>🏗️ Architecture</summary>
+
+<details>
+<summary>Frontend</summary>
 
 - [Frontend Screen Spec](Frontend-Screen-Spec)
-- [Backeend API Spec](Backend-API-Spec)
+
+</details>
+
+<details>
+<summary>Backend</summary>
+
+- [Backend API Spec](Backend-API-Spec)
+
+</details>
+
+<details>
+<summary>Database</summary>
+
 - [DB](DB)
+
+</details>
+
+<details>
+<summary>MSA gRPC</summary>
+
 - [MSA gRPC Spec](MSA-gRPC-Spec)
 
 </details>
 
+</details>
 <details>
 <summary>💻 Development</summary>
 
