@@ -101,5 +101,11 @@
 <details>
 <summary>🚨 Troubleshooting</summary>
 
+</details>
+
+</details>
+
+<details>
+<summary>⭐ Future Improvement</summary>
 
 </details>
