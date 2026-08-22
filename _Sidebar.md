@@ -14,18 +14,18 @@
 <details>
 <summary>🎲 Architecture</summary>
 
-- [Development Convention](develop_convention)
-- [Swagger Guide](develop-swagger-guide)
+- [Frontend Screen Spec](Frontend-Screen-Spec)
+- [Backeend API Spec](Backend-API-Spec)
+- [DB](DB)
+- [MSA gRPC Spec](MSA-gRPC-Spec)
 
 </details>
 
 <details>
 <summary>💻 Development</summary>
 
-- [Frontend Screen Spec](Frontend-Screen-Spec)
-- [Backeend API Spec](Backend-API-Spec)
-- [DB](DB)
-- [MSA gRPC Spec](MSA-gRPC-Spec)
+- [Development Convention](develop_convention)
+- [Swagger Guide](develop-swagger-guide)
 
 </details>
 
