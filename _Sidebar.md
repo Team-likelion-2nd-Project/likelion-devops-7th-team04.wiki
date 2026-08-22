@@ -65,7 +65,6 @@
 <summary>☁️ Infrastructure</summary>
 
 - [AWS](AWS)
-- [Network](Network)
 
 <details>
 <summary>&nbsp;&nbsp;└─ IAM</summary>
@@ -74,6 +73,8 @@
 - [IAM Permission Specification ver2](IAM-Permission-Specification-ver2)
 
 </details>
+
+- [Network](Network)
 
 </details>
 
