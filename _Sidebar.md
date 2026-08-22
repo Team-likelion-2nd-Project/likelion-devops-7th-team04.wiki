@@ -9,6 +9,7 @@
 
 - [Project Overview](Project-Overview)
 - [Tech Stack](Tech-Stack)
+- [AWS 6 Pillars](AWS-6-Pillars)
 
 </details>
 
