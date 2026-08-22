@@ -59,7 +59,7 @@
 </details>
 
 <details>
-<summary>🔌 CI/CD</summary>
+<summary>🔌 Deployment</summary>
 
 - [CI/CD](CI-CD)
 
@@ -72,5 +72,11 @@
 - [Technical Meetings](Technical-Meetings)
 - [Planning Meetings](Planning-Meetings)
 - [Retro Meetings](Retro-Meetings)
+
+</details>
+
+<details>
+<summary>🚨 Troubleshooting</summary>
+
 
 </details>
