@@ -66,7 +66,7 @@
 - [Network](Network)
 
 <details>
-<summary>IAM</summary>
+<summary>&nbsp;&nbsp;└─ IAM</summary>
 
 - [IAM Permission Specification ver1](IAM-Permission-Specification-ver1)
 - [IAM Permission Specification ver2](IAM-Permission-Specification-ver2)
