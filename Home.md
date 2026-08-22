@@ -21,5 +21,5 @@
 | Deployment | CI/CD 및 배포 전략 |
 | Meeting Notes | 주요 회의 내용 및 의사결정 |
 | Troubleshooting | 개발 중 발생한 문제와 해결 방법 |
-| Future Improvment | 3차 프로젝트에 반영할 개선점 |
+| Future Improvement | 3차 프로젝트에 반영할 개선점 |
 
