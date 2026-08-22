@@ -35,8 +35,11 @@
 <details>
 <summary>&nbsp;&nbsp;└─ Database</summary>
 
-- [DB ver1](DB-ver1)
-- [DB ver1](DB-ver1)
+- [DB Schema ver1](DB-Schema-ver1)
+- [DB Schema ver2](DB-Schema-ver2)
+- [DB Schema ver3](DB-Schema-ver3)
+- [DB Schema ver4](DB-Schema-ver4)
+
 
 </details>
 
