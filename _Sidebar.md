@@ -62,7 +62,7 @@
 <details>
 <summary>☁️ Infrastructure</summary>
 
-- [Infrastructure](Infrastructure)
+- [AWS](Infrastructure)
 
 </details>
 
