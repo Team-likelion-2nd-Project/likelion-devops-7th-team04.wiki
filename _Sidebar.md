@@ -14,8 +14,8 @@
 <details>
 <summary>💻 Development</summary>
 
-- [Development Convention](development/develop_convention)
-- [Swagger Guide](development/develop-swagger-guide)
+- [Development Convention](develop_convention)
+- [Swagger Guide](develop-swagger-guide)
 
 </details>
 
