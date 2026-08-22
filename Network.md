@@ -26,3 +26,5 @@ ALB → Public Subnet 2개에 배치 |
 - MariaDB EC2와 ElastiCache Redis는 Private Data Subnet에 배치하여 외부 인터넷으로부터 직접 접근할 수 없도록 구성한다. 
 - 외부 사용자의 Backend 요청은 Internet Gateway와 ALB를 거쳐 EKS로 전달되며, EKS에서 필요한 데이터 요청만 Security Group을 통해 MariaDB와 Redis로 전달된다.
 - Private Subnet에서 외부 통신이 필요한 경우 NAT Gateway를 통해 인터넷에 접근하며, 각 계층별 Security Group을 분리하여 최소한의 트래픽만 허용하도록 구성한다.
+
+
