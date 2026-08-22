@@ -8,6 +8,7 @@
 <summary>📌 Project</summary>
 
 - [Project Overview](Project-Overview)
+- [Tech Stack](Tech-Stack)
 
 </details>
 
