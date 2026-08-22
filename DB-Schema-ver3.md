@@ -5,6 +5,8 @@
 - 고려 사항
     - 확장성을 위해 예약 정보 안에 편의시설 정보를 분리하여 facilities 테이블에 별도로 관리 필요 (**facilities, reservation_facilities)**
     - facilites 테이블이 생성됨에 따라 hotel_info의 시설 정보 칼럼 삭제
+
+
 | 테이블 명 | 컬럼 (속성) |
 | --- | --- |
 | **users**<br>(회원/사용자) | - 유저ID(PK)<br>- 비밀번호<br>- 이름<br>- 이메일<br>- 전화번호<br>- 회원상태 |
