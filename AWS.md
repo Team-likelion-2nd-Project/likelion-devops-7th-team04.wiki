@@ -26,3 +26,22 @@
 | **DynamoDB** | 챗봇 세션/대화 이력 저장 | 세션 데이터 저장에 부담 없는 확장성 | - | `ChatSessions`(세션당 1행), `ChatMessages`(대화 append-only) |
 | **CloudWatch** | 모니터링 | AWS 표준 모니터링, EC2/EKS 지표 시각화 | EC2 직접 접속 모니터링 | Container Insights(Fargate 대응), HPA 대시보드, SNS 알람 연동 |
 | **IAM / OIDC (IRSA·Pod Identity)** | 서비스별 세분화된 AWS 권한 부여 | 고정 액세스 키 없이 최소 권한 원칙 적용 | 고정 IAM 사용자 키 | ALB Controller는 IRSA, 나머지 대부분은 Pod Identity |
+
+# 비용 추정
+
+| 서비스 | prod 사양 | 월 예상(USD) | dev 대비 |
+| --- | --- | --- | --- |
+| **EKS 클러스터** (control plane) | 동일 | ≈ 73.00 | 동일 |
+| **GPU 노드그룹** | `g4dn.xlarge` × **2대** (desired_size=2) | ≈ **767.96** | dev(1대, $383.98)의 **2배** — 수직 확장 대신 수평 확장 선택 |
+| **api-gateway 전용 노드그룹** | `t3.large` × **3대** (dev: `t3.medium`×2) | ≈ **182.21** | dev($60.74) 대비 **3배** — HPA 부하테스트 병목 대응 |
+| **EKS Fargate** | 구조 동일 | ≈ 30~50 (추정) | 큰 변화 없음 |
+| **NAT Gateway** | × 2, 동일 | ≈ 65.70+ | 동일 (실 트래픽 늘면 데이터 처리비만 증가) |
+| **VPC Endpoint (S3)** | Gateway 타입 | $0 | 동일 |
+| **ALB** | 동일 | ≈ 16.43+ | 동일 |
+| **MariaDB EC2** | `t3.small` + 루트 20GB + **영구 데이터 볼륨 20GB** (신규) | ≈ 18.38 | dev($9.19) 대비 2배 — 스펙업 + 볼륨 하나 더 생김 |
+| **Redis** | `cache.t3.small` | ≈ 24.82 | dev($12.41) 대비 2배 |
+| **GitHub Runner EC2** | prod 전용 `t3.medium` 별도 존재 | ≈ 32.77 | **dev 러너랑 별개로 하나 더** (둘 다 켜져있으면 총 2대분 과금) |
+| **S3 (frontend/logging/vectors + DB Seed)** | 신규 시딩 버킷 추가 | ≈ 3~4 | 소폭 증가 |
+| **CloudFront / ECR / DynamoDB** | 구조 동일, 리소스만 분리 | ≈ 5~8 | 큰 변화 없음 |
+| **CloudWatch** | 노드 수 늘어서 지표량 증가 | ≈ 20~30 | 소폭 증가 |
+| **합계 (GPU 2대 기준)** |  | **≈ $1,250~1,300** | dev(≈$715)의 **약 1.8배** |
