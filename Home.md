@@ -15,7 +15,6 @@
 | Development | 개발 환경 및 개발 규칙 |
 | Infrastructure | AWS 및 인프라 구성 |
 | Deployment | CI/CD 및 배포 전략 |
-| API | API 설계 및 명세 |
 | Git & GitHub | Git 전략 및 Issue/PR 규칙 |
 | Meeting Notes | 주요 회의 내용 및 의사결정 |
 | Troubleshooting | 개발 중 발생한 문제와 해결 방법 |
