@@ -101,10 +101,10 @@
 <details>
 <summary>🚨 Troubleshooting</summary>
 
-- 새로고침 연타 시 강제 로그아웃
-- Metrics-server가 Fargate 노드를 못 읽음 (HPA <unknown>)
-- ArgoCD가 HPA로 늘어난 replica를 계속 1로 되돌림
-- Graceful shutdown 부재로 스케일다운 중 요청 유실
+- [새로고침 연타 시 강제 로그아웃](TS1)
+- [Metrics-server가 Fargate 노드를 못 읽음 (HPA <unknown>)](TS2)
+- [ArgoCD가 HPA로 늘어난 replica를 계속 1로 되돌림](TS3)
+- [Graceful shutdown 부재로 스케일다운 중 요청 유실](TS4)
 
 </details>
 
@@ -113,6 +113,6 @@
 <details>
 <summary>⭐ Future Improvement</summary>
 
-- Future Improvement
+- [Future Improvement](Future-Improvement)
 
 </details>
